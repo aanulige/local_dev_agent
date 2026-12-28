@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch", "--no-readability-js"],
+      "requires_approval": []
+    },
+    "ms-learn": {
+      "url": "https://learn.microsoft.com/api/mcp",
+      "requires_approval": []
+    },
+    "aws-docs": {
+      "command": "uvx",
+      "args": ["awslabs.aws-documentation-mcp-server@latest"],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR",
+        "AWS_DOCUMENTATION_PARTITION": "aws"
+      },
+      "requires_approval": []
+    }
+  }
+}
